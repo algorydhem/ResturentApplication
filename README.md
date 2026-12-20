@@ -8,6 +8,15 @@ No backend: all data is mock data in `src/data`, state lives in a persisted Zust
     npm run dev        # http://localhost:5173
     npm run build && npm run preview
 
+## Deploy to GitHub Pages
+
+This repository is configured for the project site at https://algorydhem.github.io/ResturentApplication/.
+The GitHub Actions workflow builds the app and publishes `dist` whenever changes are pushed to `main`.
+In the repository, open **Settings → Pages** and set **Build and deployment → Source** to **GitHub Actions**.
+After the workflow finishes, open the URL above. The app uses hash-based routes, so customer and admin pages
+work on GitHub Pages without a server-side rewrite. The printer bridge still needs to run on the cashier's computer;
+GitHub Pages only hosts the frontend.
+
 Use the **Demo role** dropdown in the admin top bar (Owner, Manager, Cashier, Kitchen, Waiter, Rider). The reset button restores the seed data.
 
 ## Notes (honest labeling)
